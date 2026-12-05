@@ -5,8 +5,8 @@
     {
       "name": "pstack-zcode",
       "source": ".",
-      "version": "0.15.50",
-      "description": "The whole pstack collection for ZCode: all 54 skills plus an optional poteto-mode summary hook, off by default. One install carries everything.",
+      "version": "0.15.51",
+      "description": "The whole pstack collection for ZCode: all 60 skills plus an optional poteto-mode summary hook, off by default. One install carries everything.",
       "displayName": "pstack-zcode",
       "icon": "https://raw.githubusercontent.com/ChHsiching/pstack-zcode/main/assets/logo.png",
       "category": "developer-tools"
